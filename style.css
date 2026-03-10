@@ -1,0 +1,118 @@
+/* Modern Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Better box model handling */
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+body {
+    background-color: #f0f2f5; /* Light, clean background */
+    color: #333;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    height: 6rem;
+    line-height: 6rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* Choices Container */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    margin-top: 3rem;
+    flex-wrap: wrap; /* Responsive for smaller screens */
+}
+
+/* Individual Choice Circle */
+.choice {
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border: 4px solid transparent;
+}
+
+.choice:hover {
+    cursor: pointer;
+    background-color: #081b31;
+    transform: translateY(-10px); /* Lifts the icon up */
+    border-color: #e63946; /* Fun accent border on hover */
+    box-shadow: 0 15px 30px rgba(8, 27, 49, 0.4);
+}
+
+img {
+    height: 120px;
+    width: 120px;
+    object-fit: contain; /* Prevents stretching */
+    transition: transform 0.3s ease;
+}
+
+.choice:hover img {
+    filter: brightness(1.2);
+    transform: scale(1.1);
+}
+
+/* Scoreboard Styling */
+.scoreBoard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin-top: 4rem;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.score p {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+#user-score, #comp-score {
+    font-size: 5rem;
+    font-weight: 800;
+    color: #081b31;
+}
+
+/* Message Container */
+.msg-container {
+    margin-top: 5rem;
+}
+
+#msg {
+    background-color: #081b31;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 1.2rem 2.5rem;
+    border-radius: 50px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+/* Add these classes via JS to change message color dynamically */
+.win { background-color: #2a9d8f !important; }
+.lose { background-color: #e63946 !important; }
+.draw { background-color: #081b31 !important; }
